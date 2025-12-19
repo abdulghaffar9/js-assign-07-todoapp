@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+  
+  body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .todo-container {
+    background: #fff;
+    width: 360px;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+  
+  .todo-container h2 {
+    text-align: center;
+    margin-bottom: 16px;
+    color: #333;
+  }
+  
+  .input-group {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  
+  .input-group input {
+    flex: 1;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+  }
+  
+  .input-group input:focus {
+    outline: none;
+    border-color: #667eea;
+  }
+  
+  .input-group button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #667eea;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  
+  .input-group button:hover {
+    background: #5a67d8;
+  }
+  
+  ol {
+    list-style: none;
+  }
+  
+  ol li {
+    background: #f7f7f7;
+    padding: 10px 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  ol li span {
+    flex: 1;
+    color: #333;
+    font-size: 14px;
+  }
+  
+  ol li button {
+    margin-left: 6px;
+    padding: 6px 10px;
+    font-size: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  ol li button:first-of-type {
+    background: #ef4444;
+    color: #fff;
+  }
+  
+  ol li button:last-of-type {
+    background: #22c55e;
+    color: #fff;
+  }
+  
